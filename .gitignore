@@ -1,0 +1,23 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend - Python
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/venv/
+backend/.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
