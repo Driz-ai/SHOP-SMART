@@ -70,7 +70,8 @@ function HeroSection() {
           animate="visible"
         >
           <span className="offer-dot"></span>
-          LIMITED TIME OFFER — UP TO 30% OFF
+            LIMITED TIME OFFER — UP TO 30% OFF
+
         </motion.div>
 
         <motion.h1
