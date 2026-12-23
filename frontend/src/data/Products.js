@@ -7,6 +7,7 @@ const products = [
     price: 4500,
     oldPrice: 5500,
     rating: 4,
+    stock: 45,
     image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
   },
   {
@@ -16,6 +17,7 @@ const products = [
     price: 6500,
     oldPrice: 8000,
     rating: 5,
+    stock: 45,
     image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
   },
   {
@@ -25,6 +27,7 @@ const products = [
     price: 3800,
     oldPrice: 4500,
     rating: 4,
+    stock: 45,
     image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
   },
   {
@@ -34,6 +37,7 @@ const products = [
     price: 2900,
     oldPrice: 3500,
     rating: 5,
+    stock: 45,
     image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
   },
   {
@@ -43,6 +47,7 @@ const products = [
     price: 1800,
     oldPrice: 2200,
     rating: 4,
+    stock: 45,
     image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
   },
   {
@@ -52,8 +57,19 @@ const products = [
     price: 18500,
     oldPrice: 21000,
     rating: 5,
+    stock: 45,
     image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600",
   },
+  {
+  id: 7,
+  name: "Wireless Headphones",
+  category: "Electronics",
+  price: 4500,
+  oldPrice: 5500,
+  rating: 4,
+  stock: 45,
+  image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+},
 ];
 
 export default products;
