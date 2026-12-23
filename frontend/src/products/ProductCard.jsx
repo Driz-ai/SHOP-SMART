@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { ShoppingCart, Heart, Star } from "lucide-react";
 import "../styles/responsive.css"
 function ProductCard({ product, onAddToCart }) {
@@ -48,6 +49,10 @@ function ProductCard({ product, onAddToCart }) {
           <ShoppingCart size={18} />
           <span>Add to Cart</span>
         </button>
+
+        <Link to={`/products/${product.id}`} className="view-details-button">
+          View Details
+        </Link>
 
       </div>
     </article>
